@@ -1,0 +1,1 @@
+*insert info on how to configure a portal*
