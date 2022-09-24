@@ -15,7 +15,7 @@ portals:
 &nbsp; &nbsp; &nbsp; &nbsp; executes: [command1, command2, event1, event2]  
 
 Multiple commands can be executed, they will always execute in order. Events can be executed as well, the available events will be listed below.
-
+  
 **Available Events**
 * teleport server <server_name>
 * teleport coordinate <x> <y> <z> <yaw> <pitch> (yaw and pitch are optional)* gui open <gui
