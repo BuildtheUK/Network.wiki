@@ -12,7 +12,7 @@ portals:
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; x:  
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; y:  
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; z:  
-&nbsp; &nbsp; &nbsp; &nbsp; executes: [command1, command2, event1, event2]  
+&nbsp; &nbsp; &nbsp; &nbsp; executes: command1, command2, event1, event2  
 
 Multiple commands can be executed, they will always execute in order. Events can be executed as well, the available events will be listed below.
 <br/><br/><br/>
