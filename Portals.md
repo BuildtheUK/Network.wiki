@@ -2,7 +2,7 @@ Portals should always be added under portals:, if this is not the case they will
 
 The structure of the file would be as following.  
 
-`portals:  
+portals:  
 &nbsp; &nbsp; portalName:  
 &nbsp; &nbsp; &nbsp; &nbsp; min:  
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; x:  
@@ -12,10 +12,10 @@ The structure of the file would be as following.
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; x:  
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; y:  
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; z:  
-&nbsp; &nbsp; &nbsp; &nbsp; executes: [command1, command2, event1, event2]`  
+&nbsp; &nbsp; &nbsp; &nbsp; executes: [command1, command2, event1, event2]  
 
 Multiple commands can be executed, they will always execute in order. Events can be executed as well, the available events will be listed below.
 <br/><br/><br/>
 **Available Events**
 * teleport server <server_name>
-* teleport coordinate <x> <y> <z> <yaw> <pitch> (yaw and pitch are optional)* gui open <gui
+* teleport coordinate <x> <y> <z> <yaw> <pitch> (yaw and pitch are optional)
