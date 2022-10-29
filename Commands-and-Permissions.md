@@ -4,8 +4,14 @@
 
 **Regions**
 
+**Navigation**
+/navigation add - uknet.navigation.request
+/navigation remove <location> - uknet.navigation.remove
+/navigation suggested <location> - uknet.navigation.suggested
+
 **Staff Menu**
 - Open staff menu: uknet.staff
+- Review location requests: uknet.navigation.review
 - Review region requests: uknet.regions.request
 - Manage regions: uknet.regions.manage
 - Set region to public: uknet.regions.manage.public
