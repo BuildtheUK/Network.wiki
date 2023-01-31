@@ -4,10 +4,10 @@
 
 **Regions**
 
-**Navigation**\
-/navigation add - uknet.navigation.request\
-/navigation remove <location> - uknet.navigation.remove\
-/navigation suggested <location> - uknet.navigation.suggested
+**Navigation**
+- /navigation add - uknet.navigation.request
+- /navigation remove <location> - uknet.navigation.remove
+- /navigation suggested <location> - uknet.navigation.suggested
 
 **Staff Menu**
 - Open staff menu: uknet.staff
@@ -20,5 +20,5 @@
 - Transfer owner of region: uknet.regions.manage.owner
 - Kick members from region: uknet.regions.manage.kick
 
-**Lobby**\
-/portals reload - uknet.lobby.portals.reload
+**Lobby**
+- /portals reload - uknet.lobby.portals.reload
