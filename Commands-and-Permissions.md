@@ -5,9 +5,9 @@
 **Regions**
 
 **Navigation**
-- /navigation add - uknet.navigation.request
-- /navigation remove <location> - uknet.navigation.remove
-- /navigation suggested <location> - uknet.navigation.suggested
+- `/navigation add` - uknet.navigation.request
+- `/navigation remove <location>` - uknet.navigation.remove
+- `/navigation suggested <location>` - uknet.navigation.suggested
 
 **Staff Menu**
 - Open staff menu: uknet.staff
@@ -21,4 +21,4 @@
 - Kick members from region: uknet.regions.manage.kick
 
 **Lobby**
-- /portals reload - uknet.lobby.portals.reload
+- `/portals reload` - uknet.lobby.portals.reload
