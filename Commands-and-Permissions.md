@@ -5,8 +5,8 @@
 **Regions**
 
 **Navigation**\
-/navigation add - uknet.navigation.request
-/navigation remove <location> - uknet.navigation.remove
+/navigation add - uknet.navigation.request\
+/navigation remove <location> - uknet.navigation.remove\
 /navigation suggested <location> - uknet.navigation.suggested
 
 **Staff Menu**
