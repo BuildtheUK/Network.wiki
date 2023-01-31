@@ -4,7 +4,7 @@
 
 **Regions**
 
-**Navigation**
+**Navigation**\
 /navigation add - uknet.navigation.request
 /navigation remove <location> - uknet.navigation.remove
 /navigation suggested <location> - uknet.navigation.suggested
@@ -20,5 +20,5 @@
 - Transfer owner of region: uknet.regions.manage.owner
 - Kick members from region: uknet.regions.manage.kick
 
-**Lobby**
+**Lobby**\
 /portals reload - uknet.lobby.portals.reload
