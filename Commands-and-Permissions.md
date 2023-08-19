@@ -1,5 +1,7 @@
 ## **General Commands**
 - `/debugstick` - uknet.debugstick
+- `/light` - uknet.light
+- `/barrier` - uknet.barrier
 - `/gamemode` - uknet.gamemode
 - `/clear` - uknet.clear
 - `/phead` - uknet.phead
