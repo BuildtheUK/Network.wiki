@@ -36,7 +36,7 @@
 - Bypass Teleport Toggle: uknet.navigation.teleport.bypass
 
 ## **Progress Map**
-- /progressmap - All
+- `/progressmap` - All
 &nbsp;
 - Editing progress map - uknet.progressmap.edit
 
