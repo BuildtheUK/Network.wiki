@@ -38,7 +38,7 @@
 ## **Navigation**
 - /progressmap - All
 &nbsp;
-Editing progress map - uknet.progressmap.edit
+-Editing progress map - uknet.progressmap.edit
 
 ## **Staff**
 ### **Staff Menu**
