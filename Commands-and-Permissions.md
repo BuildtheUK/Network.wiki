@@ -35,6 +35,11 @@
 - Request Navigation Location: uknet.navigation.request
 - Bypass Teleport Toggle: uknet.navigation.teleport.bypass
 
+## **Navigation**
+- /progressmap - All
+&nbsp;
+Editing progress map - uknet.progressmap.edit
+
 ## **Staff**
 ### **Staff Menu**
 - Open staff menu: uknet.staff
