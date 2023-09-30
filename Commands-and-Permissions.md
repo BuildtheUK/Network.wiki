@@ -75,7 +75,8 @@
 **Lobby**
 - `/portals reload` - uknet.lobby.portals.reload
 
-### PTime
+## **Command Details**
+### **PTime**
 The command `/ptime` allows you to set the time of day for yourself.
 &nbsp;
 The supported formats for time area:
