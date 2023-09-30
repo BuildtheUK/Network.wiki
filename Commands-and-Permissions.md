@@ -5,6 +5,7 @@
 - `/gamemode` - uknet.gamemode
 - `/clear` - uknet.clear
 - `/phead` - uknet.phead
+- `/ptime` - uknet.ptime
 
 ## **Plot System**
 ### **Plot Difficulty Suggested**
