@@ -6,6 +6,7 @@
 - `/clear` - uknet.clear
 - `/phead` - uknet.phead
 - `/ptime` - uknet.ptime
+- `/season` - uknet.season
 
 ## **Plot System**
 ### **Plot Difficulty Suggested**
