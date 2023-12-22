@@ -31,6 +31,7 @@
 &nbsp;
 - `/navigation add` - uknet.navigation.request
 - `/navigation remove <location>` - uknet.navigation.remove
+- `/navigation update <location>` - uknet.navigation.update
 - `/navigation suggested <location>` - uknet.navigation.suggested  
 &nbsp;
 - Multiple Homes: uknet.navigation.homes
