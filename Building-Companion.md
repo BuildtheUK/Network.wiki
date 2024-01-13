@@ -1,4 +1,4 @@
-The building companion helps improve the building experience by simplifying or automated certain tasks. It is currently in an experimental phase and only includes a single feature, the parallel building tool. 
+The building companion helps improve the building experience by simplifying or automating certain tasks. It is currently in an experimental phase and only includes a single feature, the parallel building tool. 
 &nbsp;  
 
 The companion can be toggled using `/buildingcompanion` or `/bc` for short.
