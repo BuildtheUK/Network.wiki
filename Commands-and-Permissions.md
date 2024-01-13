@@ -45,7 +45,7 @@
 
 ## **Building Companion**
 - `/buildingcompanion` or `/bc` - uknet.companion
-Command details are listed in 
+Command details are listed [here](https://github.com/BTEUK/Network/wiki/Building-Companion)
 
 ## **Staff**
 ### **Staff Menu**
