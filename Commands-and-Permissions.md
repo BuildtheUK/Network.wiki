@@ -43,6 +43,10 @@
 &nbsp;
 - Edit progress map - uknet.progressmap.edit
 
+## **Building Companion**
+- `/buildingcompanion` or `/bc` - uknet.companion
+Command details are listed in 
+
 ## **Staff**
 ### **Staff Menu**
 - Open staff menu: uknet.staff
