@@ -7,7 +7,7 @@ The companion can be toggled using `/buildingcompanion` or `/bc` for short.
 The parallel building tool simplifies the creation of rectangular outlines with `/tpll`, with the companion enabled it'll record your `/tpll` locations until you have 4 unique points, if you teleport close to an existing point it will be averaged with that point. The 4 points should represent the outline of something, likely a house, with a rectangular shape.
 &nbsp;  
 
-There will be a message in chat telling you to "click here to draw the outlines", or `/bc drawoutlines` if preferred. After executing this fake blocks will be placed for the outlines of the building, however they will be drawn in a way that the rectangle will form perfectly parallel lines. The outlines can then be saved by clicking "yes" in chat or running `/bc save`, or if you are not satisfied with the outlines you can click on "no" or `/bc remove`.
+There will be a message in chat telling you to "click here to draw the outlines", or `/bc drawoutlines` if preferred. After executing this fake blocks will be placed for the outlines of the building, however they will be drawn in a way that the rectangle will form perfectly parallel lines. The outlines can then be saved by clicking "yes" in chat, or if you are not satisfied with the outlines you can click on "no".
 &nbsp;  
 
 To clear your current selected points you can use the `/bc clear` command. Teleporting to another world or server will automatically clear your selection.
