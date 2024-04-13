@@ -77,6 +77,7 @@ Command details are listed [here](https://github.com/BTEUK/Network/wiki/Building
 - Use SelectionTool: uknet.plots.select  
 &nbsp;
 - `/plotsystem setalias` - uknet.plots.setalias
+- `/plotsystem movemarker` - uknet.plots.movemarker
 
 **Lobby**
 - `/portals reload` - uknet.lobby.portals.reload
