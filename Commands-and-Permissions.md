@@ -8,6 +8,8 @@
 - `/ptime` - uknet.ptime
 - `/season` - uknet.season
 - `/msg, /tell, /w` - works similarly to default but supports multiple servers
+- `/pmute` - toggle a personal mute on a player, you will no longer see their messages
+- `/punmute` - unmutes a player you had muted
 
 ## **Plot System**
 ### **Plot Difficulty Suggested**
