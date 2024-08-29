@@ -7,6 +7,7 @@
 - `/phead` - uknet.phead
 - `/ptime` - uknet.ptime
 - `/season` - uknet.season
+- `/msg, /tell, /w` - works similarly to default but supports multiple servers
 
 ## **Plot System**
 ### **Plot Difficulty Suggested**
