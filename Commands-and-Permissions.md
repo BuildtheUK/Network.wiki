@@ -70,6 +70,10 @@ Command details are listed [here](https://github.com/BTEUK/Network/wiki/Building
 - `/mute` - uknet.mute
 - `/kick` - uknet.kick
 
+### **Promote/demote**
+- `/promote` - uknet.staff.promote - adds a role to a player
+- `/demote` - uknet.staff.demote - removes a role from a player
+
 ### **Plot System**
 - `/plotsystem create plot` - uknet.plots.create.plot
 - `/plotsystem create location` - uknet.plots.create.location
