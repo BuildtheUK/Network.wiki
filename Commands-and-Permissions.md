@@ -10,6 +10,7 @@
 - `/msg, /tell, /w` - works similarly to default but supports multiple servers
 - `/pmute` - toggle a personal mute on a player, you will no longer see their messages
 - `/punmute` - unmutes a player you had muted
+- `/focus` (`/fm, /focusmode`) - toggles focus mode, incoming chat will be hidden and players are invisible
 
 ## **Plot System**
 ### **Plot Difficulty Suggested**
